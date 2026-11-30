@@ -1,0 +1,8 @@
+# Job Application Evidence Kit
+
+> Map job requirements to real evidence, spot gaps, and export a Markdown brief for interview or application preparation.
+
+- [Live demo](https://skdas20.github.io/job-application-evidence-kit/)
+- [Source and quick start](https://github.com/skdas20/job-application-evidence-kit)
+
+No account is needed. MIT licensed. Build and test with Node.js 24.

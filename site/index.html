@@ -1,0 +1,20 @@
+<!doctype html><html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Match each job requirement with something you actually did. Find the gaps and export a brief to use when writing or preparing for an interview."><title>Job Application Evidence Kit</title>
+<link rel="stylesheet" href="./style.css"><script type="module" src="./app.js"></script>
+</head><body><main><header><p class="eyebrow">Application preparation</p><h1>Show the work behind your claims.</h1><p>Match each job requirement with something you actually did. Find the gaps and export a brief to use when writing or preparing for an interview.</p></header>
+<div class="grid">
+<section class="panel editor"><h2>Role and evidence</h2>
+<label for="role">Role name</label><input id="role" maxlength="120" placeholder="Example: Backend developer">
+<label for="requirements">Requirements, one per line</label>
+<textarea id="requirements" rows="4" maxlength="6000" placeholder="Python testing"></textarea>
+<label for="evidence">Your evidence, one entry per line</label>
+<p id="format">Use the requirement number followed by a vertical bar and a project, action, and outcome. Example: 1 | Wrote regression tests for a CSV import bug.</p>
+<textarea id="evidence" rows="5" maxlength="12000" aria-describedby="format"></textarea>
+<div class="actions"><button id="map">Map evidence</button><button id="sample" class="secondary">Load example</button></div></section>
+<section class="panel"><h2>Application brief</h2><div id="output"><p>Add the role and map your evidence to see the brief.</p></div>
+<button id="export" disabled>Download brief</button></section>
+</div><p id="status" role="status"></p>
+<footer><label><input id="show-credit" type="checkbox" checked> Show template credit</label>
+<a id="credit" href="https://github.com/skdas20/job-application-evidence-kit">Built with job-application-evidence-kit by skdas20</a></footer>
+</main></body></html>
